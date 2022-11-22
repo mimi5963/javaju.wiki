@@ -1,6 +1,6 @@
 # 클래스 이전 문법 저장용
 
-### 배열의 기본 
+## 배열의 기본 
 * 1 초기화 <p>
 -int[] arr = new int[] or int[] arr = {데이터} <p>
 -int[] arr; -> arr = new int[]{데이터} <p>

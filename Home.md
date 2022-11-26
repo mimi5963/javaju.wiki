@@ -1,4 +1,4 @@
-# 클래스 이전 문법 저장용
+# 클래스 이전 문법 
 
 ## 기본 데이터 배열 
 * 1 초기화 <p>
@@ -38,4 +38,9 @@ String은 읽기만 가능하고 변경 불가 -> String 변수에 담긴 값을
 * String to char[] and char[] to String<p>
 char[] chArr ={'A','B','C','D'};<p>
 String str = new String(chArr); -->new String에 문자열 혹은 char[]형 변수(참조형)<p>  
-char[] temp = str.toCharArray();
+char[] temp = str.toCharArray(); <p> 
+
+
+# 클래스 (ch6,ch7) <p>
+
+## ch6 <p>
